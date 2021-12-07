@@ -1,7 +1,4 @@
-Welcome to the ACE wiki!
-
-## Full Setup including SSH and Firewall [Linux - Ubuntu 20.04]   
-   **SSH setup**:
+ **SSH setup**:
 * Generate a key, shove the public key in openssh format in `~/.authorized_keys` looks like `ssh_rsa 'DASFASFASVFHDASVFHDASVFDASFDSAFASDFDASFADFSFVASFVDASFVHASDVFHASDVFHADSVFHDASVFHDASV somecomment` you'll be able to login as the user you shove the key into the folder of.
 *  if using WinSCP for sftp management import key using PuTTYgen and save in `.ppk` format in your `.ssh` folder as well 
 * Check you can login without a password (using the key)
